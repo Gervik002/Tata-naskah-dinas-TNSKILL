@@ -1,0 +1,32 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "surat-dinas",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "400.3/125/Disdik",
+  "sifat": "Segera",
+  "lampiran": "1 berkas",
+  "hal": "Undangan Rapat Koordinasi Persiapan Asesmen",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "kepada": ["Kepala SMP Negeri se-Kabupaten Contoh"],
+  "alamat_tujuan": "Contoh",
+  "isi": [
+    "Dalam rangka persiapan pelaksanaan asesmen tahun 2027, kami mengundang Saudara untuk menghadiri rapat koordinasi yang akan dilaksanakan pada:",
+    {"rincian": {"hari, tanggal": "Senin, 28 Desember 2026", "waktu": "pukul 09.00 WIB sampai dengan selesai", "tempat": "Aula Dinas Pendidikan Kabupaten Contoh", "acara": "Koordinasi persiapan asesmen"}},
+    "Mengingat pentingnya acara tersebut, kami mengharapkan Saudara hadir tepat waktu dan membawa data sebagaimana tercantum dalam lampiran surat ini.",
+    "Atas perhatian dan kerja sama Saudara, kami mengucapkan terima kasih."
+  ],
+  "penanda_tangan": {
+    "jabatan": "Kepala Dinas Pendidikan",
+    "nama": "Dr. Budi Santoso, S.Pd., M.Pd.",
+    "pangkat": "Pembina Utama Muda (IV/c)",
+    "nip": "197503122000031002"
+  },
+  "tembusan": ["Bupati Contoh", "Sekretaris Daerah Kabupaten Contoh"],
+  "lampiran_isi": [
+    {"judul": "Daftar data yang dibawa", "isi": [{"tabel": {"kepala": ["No.", "Jenis Data", "Keterangan"], "baris": [["1.", "Jumlah peserta asesmen per kelas", "Salinan cetak"], ["2.", "Jumlah komputer yang berfungsi", "Salinan cetak"]]}}]}
+  ]
+}

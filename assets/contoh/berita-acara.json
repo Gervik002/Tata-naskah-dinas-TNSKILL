@@ -1,0 +1,18 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "berita-acara",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "000.2.3.2/18/Disdik/2026",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "pihak_pertama": {"nama": "Dr. Budi Santoso, S.Pd., M.Pd.", "nip": "197503122000031002", "pangkat": "Pembina Utama Muda (IV/c)", "jabatan": "Kepala Dinas Pendidikan Kabupaten Contoh", "alamat": "Jalan Merdeka Nomor 10, Contoh"},
+  "pihak_kedua": {"nama": "Dewi Lestari, S.Pd.", "nip": "197906082006042005", "pangkat": "Pembina (IV/a)", "jabatan": "Kepala SMP Negeri 1 Contoh", "alamat": "Jalan Pelajar Nomor 1, Contoh"},
+  "kegiatan": "serah terima barang inventaris",
+  "pokok": ["Pihak Pertama menyerahkan 20 (dua puluh) unit komputer dalam keadaan baik kepada Pihak Kedua; dan", "Pihak Kedua menerima dan bertanggung jawab atas pemeliharaan barang tersebut."],
+  "rangkap": "2 (dua)",
+  "dasar": ["Keputusan Kepala Dinas Pendidikan Kabupaten Contoh Nomor 030/12/Disdik Tahun 2026"],
+  "mengetahui": {"jabatan": "Sekretaris Dinas Pendidikan", "nama": "Siti Aminah, S.E., M.Si.", "nip": "198002152005012003", "pangkat": "Pembina Tingkat I (IV/b)"}
+}

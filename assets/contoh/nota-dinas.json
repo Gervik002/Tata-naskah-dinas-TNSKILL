@@ -1,0 +1,23 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "nota-dinas",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "400.3/45/Sekr/2026",
+  "sifat": "Biasa",
+  "lampiran": "-",
+  "hal": "Laporan Persiapan Rapat Koordinasi",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "kepada": ["Kepala Dinas Pendidikan"],
+  "dari": "Sekretaris Dinas Pendidikan",
+  "isi": [
+    "Sehubungan dengan rencana rapat koordinasi persiapan asesmen pada tanggal 28 Desember 2026, dengan ini kami laporkan hal-hal sebagai berikut:",
+    {"daftar": ["undangan telah disampaikan kepada 42 kepala SMP negeri;", "ruang rapat dan perangkat presentasi telah disiapkan; dan", "bahan paparan menunggu persetujuan Bapak/Ibu."]},
+    "Demikian laporan ini kami sampaikan untuk mendapat arahan lebih lanjut."
+  ],
+  "penanda_tangan": {"jabatan": "Sekretaris Dinas Pendidikan", "nama": "Siti Aminah, S.E., M.Si.", "pangkat": "Pembina Tingkat I (IV/b)", "nip": "198002152005012003"},
+  "tembusan": []
+}

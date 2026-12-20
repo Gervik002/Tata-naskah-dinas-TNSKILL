@@ -1,0 +1,28 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "surat-edaran",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "5",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "kepada": ["Kepala SD Negeri se-Kabupaten Contoh", "Kepala SMP Negeri se-Kabupaten Contoh"],
+  "tentang": "Pengaturan Kegiatan Belajar pada Akhir Semester",
+  "bagian": [
+    {"judul": "Latar Belakang", "isi": ["Kegiatan belajar pada akhir semester perlu diatur agar berjalan tertib di semua satuan pendidikan."]},
+    {"judul": "Maksud dan Tujuan", "isi": ["Surat edaran ini dimaksudkan sebagai pedoman bagi kepala sekolah dalam mengatur kegiatan akhir semester."]},
+    {"judul": "Ruang Lingkup", "isi": ["Surat edaran ini berlaku bagi SD dan SMP negeri di Kabupaten Contoh."]},
+    {"judul": "Dasar", "isi": ["Kalender pendidikan Kabupaten Contoh tahun pelajaran 2026/2027."]},
+    {"judul": "Isi Edaran", "isi": [{"daftar": ["Kepala sekolah menyusun jadwal kegiatan akhir semester.", "Kepala sekolah menyampaikan jadwal tersebut kepada orang tua peserta didik."], "gaya": "a"}]},
+    {"judul": "Penutup", "isi": ["Surat edaran ini untuk dilaksanakan dengan penuh tanggung jawab."]}
+  ],
+  "penanda_tangan": {
+    "jabatan": "Kepala Dinas Pendidikan",
+    "nama": "Dr. Budi Santoso, S.Pd., M.Pd.",
+    "pangkat": "Pembina Utama Muda (IV/c)",
+    "nip": "197503122000031002"
+  },
+  "tembusan": ["Bupati Contoh"]
+}

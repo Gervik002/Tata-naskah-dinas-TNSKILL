@@ -1,0 +1,35 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "keputusan",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "800/77",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "pejabat_penetap": "Kepala Dinas Pendidikan Kabupaten Contoh",
+  "tentang": "Pembentukan Panitia Asesmen Tahun 2027",
+  "menimbang": [
+    "bahwa untuk kelancaran pelaksanaan asesmen tahun 2027, perlu membentuk panitia",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Keputusan Kepala Dinas Pendidikan tentang Pembentukan Panitia Asesmen Tahun 2027"
+  ],
+  "mengingat": [
+    "Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional",
+    "Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah sebagaimana telah beberapa kali diubah"
+  ],
+  "diktum": [
+    "Membentuk Panitia Asesmen Tahun 2027 dengan susunan sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Keputusan ini.",
+    "Panitia sebagaimana dimaksud dalam Diktum KESATU bertugas menyiapkan, melaksanakan, dan melaporkan asesmen.",
+    "Keputusan ini mulai berlaku pada tanggal ditetapkan."
+  ],
+  "penanda_tangan": {
+    "jabatan": "Kepala Dinas Pendidikan",
+    "nama": "Dr. Budi Santoso, S.Pd., M.Pd.",
+    "pangkat": "Pembina Utama Muda (IV/c)",
+    "nip": "197503122000031002"
+  },
+  "lampiran_isi": [
+    {"judul": "Susunan Panitia Asesmen Tahun 2027", "isi": [{"tabel": {"kepala": ["No.", "Nama", "Kedudukan dalam Panitia"], "baris": [["1.", "Siti Aminah", "Ketua"], ["2.", "Rina Wulandari", "Sekretaris"], ["3.", "Agus Prasetyo", "Anggota"]]}}]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "rezim": "permendagri-1-2023",
+  "jenis": "surat-tugas",
+  "kop": {
+    "baris": ["Pemerintah Kabupaten Contoh", "Dinas Pendidikan"],
+    "alamat": ["Jalan Merdeka Nomor 10, Sukamaju, Contoh, Jawa Barat 45000,", "Telepon (0260) 123456, Laman disdik.contohkab.go.id,", "Pos-el disdik@contohkab.go.id"]
+  },
+  "nomor": "800.1.11.1/210/Disdik/2026",
+  "tempat": "Contoh",
+  "tanggal": "2026-12-21",
+  "menimbang": ["bahwa untuk memastikan kesiapan satuan pendidikan, perlu menugaskan pegawai untuk melakukan monitoring"],
+  "dasar": ["Dokumen Pelaksanaan Anggaran Dinas Pendidikan Kabupaten Contoh Tahun Anggaran 2026"],
+  "latar": "Dalam rangka monitoring kesiapan asesmen",
+  "petugas": [
+    {"nama": "Rina Wulandari, S.Pd.", "pangkat": "Penata (III/c)", "nip": "198805202012012001", "jabatan": "Pengawas Sekolah Ahli Muda", "peran": "Ketua Tim"},
+    {"nama": "Agus Prasetyo, S.Kom.", "pangkat": "Penata Muda (III/a)", "nip": "199503172020121002", "jabatan": "Pranata Komputer Ahli Pertama", "peran": "Anggota"}
+  ],
+  "untuk": [
+    "Melaksanakan monitoring kesiapan asesmen di SMP Negeri 1 Contoh pada tanggal 29 Desember 2026",
+    "Menyampaikan laporan tertulis hasil monitoring paling lambat 3 (tiga) hari setelah pelaksanaan tugas"
+  ],
+  "penanda_tangan": {
+    "jabatan": "Kepala Dinas Pendidikan",
+    "nama": "Dr. Budi Santoso, S.Pd., M.Pd.",
+    "pangkat": "Pembina Utama Muda (IV/c)",
+    "nip": "197503122000031002"
+  }
+}
