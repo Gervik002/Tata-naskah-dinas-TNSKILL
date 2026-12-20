@@ -184,13 +184,14 @@ def _lanjutan(sel: Any) -> bool:
 def _hitung_huruf(dok: Any, naskah: Naskah) -> None:
     """Hitung huruf dan ukuran terpakai, dibobot jumlah karakter."""
     baku = _huruf_baku(dok)
+    simpanan: dict[tuple[str | None, str | None], tuple[str | None, float | None]] = {}
     for unsur in dok.element.body.iter(_P):
         par = Paragraph(unsur, dok)
         for run in par.runs:
             banyak = len(run.text.strip())
             if not banyak:
                 continue
-            nama, ukuran = _huruf_run(run, par, baku)
+            nama, ukuran = _huruf_run(run, par, baku, simpanan)
             naskah.huruf[nama] += banyak
             if ukuran:
                 naskah.ukuran[ukuran] += banyak
@@ -206,12 +207,35 @@ def _huruf_baku(dok: Any) -> tuple[str | None, float | None]:
     return nama, int(ukuran.get(qn("w:val"))) / 2 if ukuran is not None else 10.0
 
 
-def _huruf_run(run: Any, par: Paragraph, baku: tuple[str | None, float | None]) -> tuple[str, float | None]:
-    """Telusuri pewarisan: run, gaya karakter, gaya alinea, lalu docDefaults."""
+def _huruf_run(
+    run: Any,
+    par: Paragraph,
+    baku: tuple[str | None, float | None],
+    simpanan: dict[tuple[str | None, str | None], tuple[str | None, float | None]],
+) -> tuple[str, float | None]:
+    """Telusuri pewarisan: run, gaya karakter, gaya alinea, lalu docDefaults.
+
+    Pencarian gaya lambat pada tabel besar, jadi hasilnya disimpan per pasangan gaya.
+    """
     nama, ukuran = run.font.name, run.font.size
-    for gaya in (run.style, par.style):
+    if nama is None or ukuran is None:
+        kunci = (run._r.style, par._p.style)
+        if kunci not in simpanan:
+            simpanan[kunci] = _huruf_gaya(run.style, par.style)
+        nama_gaya, ukuran_gaya = simpanan[kunci]
+        nama = nama or nama_gaya
+        ukuran_pt = ukuran.pt if ukuran else ukuran_gaya
+    else:
+        ukuran_pt = ukuran.pt
+    return nama or baku[0] or "huruf tema Word", ukuran_pt or baku[1]
+
+
+def _huruf_gaya(*daftar_gaya: Any) -> tuple[str | None, float | None]:
+    """Huruf dan ukuran pertama yang ditetapkan oleh gaya atau induknya."""
+    nama, ukuran = None, None
+    for gaya in daftar_gaya:
         while gaya is not None and (nama is None or ukuran is None):
             nama = nama or gaya.font.name
             ukuran = ukuran or gaya.font.size
             gaya = gaya.base_style
-    return nama or baku[0] or "huruf tema Word", ukuran.pt if ukuran else baku[1]
+    return nama, ukuran.pt if ukuran else None

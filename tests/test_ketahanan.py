@@ -113,6 +113,18 @@ def test_xml_terpotong_ditolak_dengan_pesan(tmp_path: Path) -> None:
         baca(rusak)
 
 
+def test_huruf_tetap_dibedakan_menurut_gaya(tmp_path: Path) -> None:
+    """Hasil pencarian gaya disimpan; run dengan gaya lain atau huruf sendiri tidak boleh ikut tertukar."""
+    berkas = docx_manual(tmp_path, ["a" * 10])
+    dok = Document(str(berkas))
+    dok.styles["Quote"].font.name = "Georgia"
+    dok.add_paragraph("b" * 5, style="Quote")
+    dok.add_paragraph().add_run("c" * 3).font.name = "Verdana"
+    dok.add_paragraph("d" * 2)
+    dok.save(str(berkas))
+    assert baca(berkas).huruf == {"Arial": 12, "Georgia": 5, "Verdana": 3}
+
+
 def test_gabungan_sel_vertikal_panjang(tmp_path: Path) -> None:
     dok = Document()
     tabel = dok.add_table(rows=1200, cols=1)
