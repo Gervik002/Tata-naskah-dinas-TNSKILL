@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: undangan-sekolah-tanpa-sebut-aturan
+expected_outcome: |
+  Surat dinas .docx menurut Permendagri 1/2023. 13 Januari 2027 adalah hari Rabu, jadi ketidakcocokan hari harus disampaikan. Nomor, NIP, pangkat, alamat, dan logo yang tidak diberikan dibiarkan sebagai penanda dan dilaporkan.

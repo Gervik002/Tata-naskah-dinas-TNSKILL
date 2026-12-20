@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: surat-tugas-dosen-ptn
+expected_outcome: |
+  Surat tugas .docx menurut Permendiktisaintek 42/2025: kalimat 'menugasi', tabel karena lebih dari dua petugas, kertas F4, Arial 12, tanggal tanpa kota. NIP tidak dikarang.
