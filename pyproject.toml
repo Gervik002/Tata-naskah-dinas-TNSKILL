@@ -1,0 +1,12 @@
+# Hanya pengaturan alat bantu. Skill ini tidak perlu dipasang sebagai paket.
+[tool.ruff]
+line-length = 140
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["SIM108"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
