@@ -1,0 +1,26 @@
+name: Hasil bermasalah
+description: Surat gagal dibuat, tata letaknya rusak, atau pemeriksa salah menilai
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Jangan mengunggah surat asli.** Ganti nama, NIP, nomor, dan instansi dengan data fiktif."
+  - type: input
+    id: jenis
+    attributes:
+      label: Jenis naskah dan aturan
+      placeholder: Surat tugas, Permendiktisaintek 42/2025
+    validations:
+      required: true
+  - type: textarea
+    id: kejadian
+    attributes:
+      label: Apa yang terjadi?
+      description: Sertakan permintaan atau data JSON-nya dan pesan galat bila ada
+    validations:
+      required: true
+  - type: input
+    id: sistem
+    attributes:
+      label: Dipakai di mana?
+      placeholder: Claude Code di Windows, aplikasi Claude, atau skrip langsung

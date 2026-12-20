@@ -1,0 +1,30 @@
+name: Aturan keliru atau berubah
+description: Bentuk surat tidak sesuai peraturan, atau peraturannya sudah diganti
+labels: [aturan]
+body:
+  - type: dropdown
+    id: rezim
+    attributes:
+      label: Aturan
+      options:
+        - Permendagri 1/2023
+        - PerANRI 5/2021
+        - Permendiktisaintek 42/2025
+        - Permendikdasmen 2/2026
+        - PMA 12/2026
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: keliru
+    attributes:
+      label: Apa yang keliru, dan seharusnya bagaimana?
+    validations:
+      required: true
+  - type: input
+    id: dasar
+    attributes:
+      label: Dasar aturan
+      description: Nomor pasal atau halaman lampiran, dan tautan JDIH
+    validations:
+      required: true
