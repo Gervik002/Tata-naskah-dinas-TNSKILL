@@ -1,0 +1,72 @@
+{
+  "id": "pma-12-2026",
+  "alias": ["pma", "kemenag", "madrasah", "ptkn", "kua", "uin", "iain"],
+  "nama": "PMA 12/2026",
+  "judul": "Peraturan Menteri Agama Nomor 12 Tahun 2026 tentang Tata Naskah Dinas pada Kementerian Agama",
+  "berlaku_untuk": "Kemenag pusat, kanwil, kankemenag, KUA, madrasah negeri, UPT, dan PTKN (UIN/IAIN/STAIN)",
+  "status": "Berlaku sejak 20 Juli 2026 (BN 2026 Nomor 489); masa penyesuaian paling lama 2 tahun (Pasal 15)",
+  "sumber": "https://bimashindu.kemenag.go.id/storage/files/PMA%20NOMOR%2012%20TAHUN%202026%20TATA%20NASKAH%20DINAS.pdf",
+  "dicek": "2026-12-21",
+  "margin_cm": {"atas": 2.0, "bawah": 2.5, "kiri": 3.0, "kanan": 2.0, "dasar": "Lampiran Bab III.C.12"},
+  "nomor_halaman": {"format": "-{n}-", "dasar": "Lampiran Bab III.C.8"},
+  "tembusan": {"tanpa_yth": false, "tanpa_arsip": "saran", "an_wajib_tembusan": false, "titik_dua_jika_satu": false, "dasar": "Lampiran Bab III.C.13"},
+  "penanda_tangan": {"dasar": "Lampiran Bab II", "tanpa_nip": ["menteri"], "tanpa_gelar_jika_status": {}},
+  "kop": {
+    "dasar": "Lampiran Bab III.C.2",
+    "huruf": "Arial", "ukuran_awal": 14, "ukuran_akhir": 12, "ukuran_ketiga": 11, "ukuran_alamat": 9,
+    "tebal_awal": true, "tebal_akhir": true, "tebal_tengah": true,
+    "lambang_tinggi_cm": 2.15, "lambang_lebar_cm": 2.024, "logo_tinggi_cm": 2.0,
+    "jabatan_huruf": "Bookman Old Style", "jabatan_tebal": true, "alamat_jabatan_di_kaki": false,
+    "label_logo": "LOGO KEMENAG/PTKN"
+  },
+  "jenis": {
+    "nota-dinas": {
+      "kategori": "korespondensi internal", "huruf": "Arial", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["A4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.B.1.a", "judul_tebal": true, "pembuka": "Dengan hormat",
+      "kepala": ["Yth.", "Dari", "Hal", "Tanggal"], "letak_tanggal": "kepala", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "NOMOR: {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "bulan", "tahun"], "contoh": "17/B.IV/OT.01/03/2026", "dasar": "Lampiran Bab III.C.6.d"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "surat-dinas": {
+      "kategori": "korespondensi eksternal", "huruf": "Arial", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["A4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.B.2", "pembuka": "Dengan hormat",
+      "angka_lampiran_huruf_satu_digit": true, "kepala": ["Nomor", "Sifat", "Lampiran", "Hal"],
+      "letak_tanggal": "sebaris-nomor", "tempat_di_tanggal": true, "kata_di": "kota-saja",
+      "nomor": {"bentuk": "kepala", "unsur": ["keamanan", "urut", "kode_jabatan", "klasifikasi", "bulan", "tahun"], "contoh": "B/123/SJ/HM.01/06/2026", "dasar": "Lampiran Bab III.C.6.e"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "surat-tugas": {
+      "kategori": "penugasan", "huruf": "Arial", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["A4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.A.3", "judul_tebal": true,
+      "bentuk": "konsiderans", "konsiderans": ["menimbang", "dasar"], "kata_tugas": "Memberi Tugas", "lampirkan_jika_lebih_dari": 3,
+      "tanpa_atas_nama": true,
+      "letak_tanggal": "kaki", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR: {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "bulan", "tahun"], "contoh": "19/SJ/OT.01/02/2026", "dasar": "Lampiran Bab III.C.6.c"},
+      "data_petugas": ["nama", "nip", "jabatan", "peran"], "petugas_tanpa_gelar": true,
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "surat-edaran": {
+      "kategori": "pengaturan", "huruf": "Bookman Old Style", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["F4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.A.1.b", "judul_tebal": true, "yth": "sebelum-judul", "nama_jabatan_di_judul": true, "kop_tengah": true,
+      "bagian_wajib": ["Latar Belakang", "Maksud dan Tujuan", "Ruang Lingkup", "Dasar", "Isi Edaran", "Penutup"],
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran Bab II.A.1.b"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "keputusan": {
+      "kategori": "penetapan", "huruf": "Bookman Old Style", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["F4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.A.2 (bentuk mengikuti peraturan perundang-undangan)",
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran Bab III.C.6.a"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "berita-acara": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Lampiran Bab III.C.11", "kertas": ["A4"], "dasar_kertas": "Lampiran Bab III.C.19",
+      "dasar": "Lampiran Bab II.C.3", "judul_tebal": true, "pihak_kiri": "kedua",
+      "penutup": "Berita Acara ini dibuat dengan sesungguhnya berdasarkan {dasar}.",
+      "letak_tanggal": "kalimat", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR: {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "kode_naskah", "bulan", "tahun"], "kode_naskah": "BA", "contoh": "17/B.IV/KP.01/BA/04/2026", "dasar": "Lampiran Bab III.C.6.f"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    }
+  }
+}

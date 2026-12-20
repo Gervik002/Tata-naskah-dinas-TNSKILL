@@ -1,0 +1,72 @@
+{
+  "id": "permendikdasmen-2-2026",
+  "alias": ["permendikdasmen", "dikdasmen", "kemendikdasmen", "bpmp", "bbpmp", "balai-bahasa"],
+  "nama": "Permendikdasmen 2/2026",
+  "judul": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 2 Tahun 2026 tentang Tata Naskah Dinas di Lingkungan Kementerian Pendidikan Dasar dan Menengah",
+  "berlaku_untuk": "Unit utama, pusat, dan UPT Kemendikdasmen. Bukan untuk sekolah negeri milik pemda (pakai Permendagri 1/2023)",
+  "status": "Berlaku sejak 7 Januari 2026 (BN 2026 Nomor 2); mencabut Permendikbud 3/2021 untuk urusan dikdasmen",
+  "sumber": "https://peraturan.bpk.go.id/Details/344197/permendikdasmen-no-2-tahun-2026",
+  "dicek": "2026-12-21",
+  "margin_cm": {"atas": 2.0, "bawah": 2.5, "kiri": 3.0, "kanan": 2.0, "dasar": "Pasal 53"},
+  "nomor_halaman": {"format": "- {n} -", "dasar": "Pasal 54"},
+  "tembusan": {"tanpa_yth": true, "tanpa_arsip": "salah", "an_wajib_tembusan": false, "titik_dua_jika_satu": true, "dasar": "Pasal 55"},
+  "penanda_tangan": {"dasar": "Lampiran", "tanpa_nip": ["menteri"], "tanpa_gelar_jika_status": {}},
+  "kop": {
+    "dasar": "Pasal 40 ayat (4): bentuk dan ukuran ditetapkan dengan Keputusan Menteri, jadi cocokkan dengan kop resmi unit",
+    "huruf": "Times New Roman", "ukuran_awal": 16, "ukuran_akhir": 14, "ukuran_alamat": 12,
+    "tebal_awal": false, "tebal_akhir": true, "tebal_tengah": true,
+    "lambang_tinggi_cm": 2.5, "lambang_lebar_cm": null, "logo_tinggi_cm": 3.0,
+    "jabatan_huruf": "Bookman Old Style", "jabatan_tebal": false, "alamat_jabatan_di_kaki": false,
+    "label_logo": "LOGO KEMENTERIAN"
+  },
+  "jenis": {
+    "nota-dinas": {
+      "kategori": "korespondensi internal", "huruf": "Arial", "dasar_huruf": "Pasal 51", "kertas": ["A4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 7b",
+      "kepala": ["Yth.", "Dari", "Hal"], "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "75/C.C3/DM.00.10/2025", "dasar": "Lampiran (penomoran)"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "tolak_identitas": true, "koma": "salah"}
+    },
+    "surat-dinas": {
+      "kategori": "korespondensi eksternal", "huruf": "Arial", "dasar_huruf": "Pasal 51", "kertas": ["A4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 11b",
+      "kepala": ["Nomor", "Lampiran", "Hal"], "lampiran_opsional": true, "angka_lampiran_huruf_maks_kata": 1,
+      "letak_tanggal": "sebaris-nomor", "tempat_di_tanggal": false, "kata_di": "dilarang",
+      "nomor": {"bentuk": "kepala", "unsur": ["urut", "keamanan", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "74/B/MDM.A/KS.03.01/2025", "dasar": "Lampiran (penomoran)"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "tolak_identitas": true, "koma": "salah"}
+    },
+    "surat-tugas": {
+      "kategori": "penugasan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 51", "kertas": ["F4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 6c dan 6d",
+      "bentuk": "kalimat", "kata_tugas": "menugasi", "akhir_pembuka": "", "tabel_jika_lebih_dari": 2,
+      "penutup": "Surat tugas ini dibuat untuk dilaksanakan dengan penuh tanggung jawab dan yang bersangkutan diharapkan membuat laporan.",
+      "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "140/B.B4/GT.01.03/2025", "dasar": "Lampiran (penomoran)"},
+      "data_petugas": ["nama", "nip", "pangkat", "jabatan"],
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "tolak_identitas": true, "koma": "salah"}
+    },
+    "surat-edaran": {
+      "kategori": "pengaturan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 51", "kertas": ["F4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 2b", "yth": "setelah-judul",
+      "bagian_wajib": ["Latar Belakang", "Maksud dan Tujuan", "Ruang Lingkup", "Dasar", "Isi Edaran"], "penutup_tanpa_judul": true,
+      "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran contoh 2b"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "tolak_identitas": true, "koma": "salah"}
+    },
+    "keputusan": {
+      "kategori": "penetapan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 51", "kertas": ["F4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 4b dan 4c", "an_kapital": true,
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran contoh 4c"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "berita-acara": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Pasal 51", "kertas": ["A4"], "dasar_kertas": "Lampiran huruf E",
+      "dasar": "Lampiran contoh 14a", "pihak_kiri": "kedua",
+      "penutup": "Berita acara ini dibuat dengan sesungguhnya berdasarkan {dasar}.",
+      "letak_tanggal": "kalimat", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "keamanan", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "11/R/MDM.A/KP.09.00/2025", "dasar": "Lampiran (penomoran)"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    }
+  }
+}

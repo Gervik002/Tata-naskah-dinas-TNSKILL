@@ -1,0 +1,71 @@
+{
+  "id": "permendiktisaintek-42-2025",
+  "alias": ["permendiktisaintek", "dikti", "diktisaintek", "ptn", "kampus", "lldikti", "universitas"],
+  "nama": "Permendiktisaintek 42/2025",
+  "judul": "Peraturan Menteri Pendidikan Tinggi, Sains, dan Teknologi Nomor 42 Tahun 2025 tentang Tata Naskah Dinas",
+  "berlaku_untuk": "Kemdiktisaintek, LLDIKTI, dan perguruan tinggi negeri",
+  "status": "Berlaku sejak 27 Oktober 2025 (BN 2025 Nomor 879)",
+  "sumber": "https://www.peraturan.go.id/files/permendiktisaintek-no-42-tahun-2025.pdf",
+  "dicek": "2026-12-21",
+  "margin_cm": {"atas": 2.0, "bawah": 2.5, "kiri": 3.0, "kanan": 2.0, "dasar": "Pasal 47"},
+  "nomor_halaman": {"format": "- {n} -", "dasar": "Pasal 48"},
+  "tembusan": {"tanpa_yth": false, "tanpa_arsip": "saran", "an_wajib_tembusan": false, "titik_dua_jika_satu": true, "dasar": "Lampiran"},
+  "penanda_tangan": {"dasar": "Lampiran", "tanpa_nip": ["menteri"], "tanpa_gelar_jika_status": {}},
+  "kop": {
+    "dasar": "Lampiran (keterangan kepala Naskah Dinas)",
+    "huruf": "Times New Roman", "ukuran_awal": 16, "ukuran_akhir": 14, "ukuran_alamat": 12,
+    "tebal_awal": false, "tebal_akhir": true, "tebal_tengah": true,
+    "lambang_tinggi_cm": 2.5, "lambang_lebar_cm": null, "logo_tinggi_cm": 3.0, "garis_dari_atas_cm": 4.5,
+    "jabatan_huruf": "Bookman Old Style", "jabatan_tebal": false, "alamat_jabatan_di_kaki": false,
+    "label_logo": "LOGO PTN"
+  },
+  "jenis": {
+    "nota-dinas": {
+      "kategori": "korespondensi internal", "huruf": "Arial", "dasar_huruf": "Pasal 45", "kertas": ["A4"], "dasar_kertas": "Lampiran (penggunaan kertas)",
+      "dasar": "Lampiran contoh nota dinas",
+      "kepala": ["Yth.", "Dari", "Hal"], "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "243/UN2/KU.XX.XX/2025", "dasar": "Pasal 38-42"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": ["nip"], "koma": "salah"}
+    },
+    "surat-dinas": {
+      "kategori": "korespondensi eksternal", "huruf": "Arial", "dasar_huruf": "Pasal 45", "kertas": ["A4"], "dasar_kertas": "Lampiran (penggunaan kertas)",
+      "dasar": "Lampiran contoh surat dinas",
+      "kepala": ["Nomor", "Lampiran", "Hal"], "lampiran_opsional": true, "angka_lampiran_huruf_maks_kata": 2,
+      "letak_tanggal": "sebaris-nomor", "tempat_di_tanggal": false, "kata_di": "dilarang",
+      "nomor": {"bentuk": "kepala", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "243/UN2/KU.XX.XX/2025", "dasar": "Pasal 38-42"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": ["nip"], "koma": "salah"}
+    },
+    "surat-tugas": {
+      "kategori": "penugasan", "huruf": "Arial", "dasar_huruf": "Pasal 45 (Bookman Old Style dikecualikan untuk penugasan) dan contoh 6a/6b", "kertas": ["F4"], "dasar_kertas": "Lampiran (Naskah Dinas arahan)",
+      "dasar": "Lampiran contoh 6a dan 6b",
+      "bentuk": "kalimat", "kata_tugas": "menugasi", "akhir_pembuka": ",", "tabel_jika_lebih_dari": 2,
+      "penutup": "Surat tugas ini dibuat untuk dilaksanakan dengan penuh tanggung jawab dan membuat laporan.",
+      "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "243/UN2/KP.XX.XX/2025", "dasar": "Pasal 38-42"},
+      "data_petugas": ["nama", "nip", "pangkat", "jabatan"],
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": ["nip"], "koma": "salah"}
+    },
+    "surat-edaran": {
+      "kategori": "pengaturan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 45", "kertas": ["F4"], "dasar_kertas": "Lampiran (Naskah Dinas arahan)",
+      "dasar": "Lampiran contoh surat edaran", "yth": "setelah-judul", "bagian_wajib": [], "wajib_dasar_hukum": true,
+      "letak_tanggal": "kaki", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Pasal 40"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": ["nip"], "koma": "salah"}
+    },
+    "keputusan": {
+      "kategori": "penetapan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 45", "kertas": ["F4"], "dasar_kertas": "Lampiran (Naskah Dinas arahan)",
+      "dasar": "Lampiran contoh 4a dan 4b",
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Pasal 40 ayat (1); Lampiran menulis pola nomor/kode/tahun, jadi ikuti register instansi"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "berita-acara": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Pasal 45", "kertas": ["A4"], "dasar_kertas": "Lampiran (penggunaan kertas)",
+      "dasar": "Lampiran contoh 15", "pihak_kiri": "pertama",
+      "penutup": "Berita acara ini dibuat dengan sesungguhnya berdasarkan {dasar}.",
+      "letak_tanggal": "kalimat", "tempat_di_tanggal": true, "tanggal_di_dibuat": true,
+      "nomor": {"bentuk": "Nomor {nomor}", "unsur": ["urut", "kode_jabatan", "klasifikasi", "tahun"], "contoh": "243/UN2/LK.XX.XX/2025", "dasar": "Pasal 38-42"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    }
+  }
+}

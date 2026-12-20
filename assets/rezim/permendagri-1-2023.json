@@ -1,0 +1,75 @@
+{
+  "id": "permendagri-1-2023",
+  "alias": ["permendagri", "pemda", "kemendagri", "opd", "sekolah-negeri", "kelurahan", "kecamatan"],
+  "nama": "Permendagri 1/2023",
+  "judul": "Peraturan Menteri Dalam Negeri Nomor 1 Tahun 2023 tentang Tata Naskah Dinas di Lingkungan Pemerintah Daerah",
+  "berlaku_untuk": "Pemerintah provinsi/kabupaten/kota, perangkat daerah, UPTD, kecamatan, kelurahan, dan sekolah negeri milik pemda",
+  "status": "Berlaku sejak 15 Februari 2023 (BN 2023 Nomor 144); mencabut Permendagri 54/2009",
+  "sumber": "https://peraturan.go.id/files/bn144-2023.pdf",
+  "dicek": "2026-12-21",
+  "margin_cm": {"atas": 2.0, "bawah": 2.5, "kiri": 3.0, "kanan": 2.0, "dasar": "Pasal 34"},
+  "nomor_halaman": {"format": "{n}", "dasar": "Pasal 35"},
+  "tembusan": {"tanpa_yth": false, "tanpa_arsip": "salah", "an_wajib_tembusan": true, "titik_dua_jika_satu": true, "dasar": "Pasal 36"},
+  "penanda_tangan": {
+    "dasar": "Pasal 44",
+    "tanpa_nip": ["kepala-daerah", "wakil-kepala-daerah", "sekda"],
+    "tanpa_gelar_jika_status": {"kepala-daerah": ["plt", "plh", "pj", "pjs"], "sekda": ["pj", "plh"]}
+  },
+  "kop": {
+    "dasar": "Pasal 22-25 dan Lampiran huruf II",
+    "huruf": "Arial", "ukuran_awal": 12, "ukuran_akhir": 16, "ukuran_alamat": 10,
+    "tebal_awal": false, "tebal_akhir": true,
+    "lambang_tinggi_cm": 2.5, "lambang_lebar_cm": null, "logo_tinggi_cm": 2.2,
+    "jabatan_huruf": "Bookman Old Style", "jabatan_tebal": false, "alamat_jabatan_di_kaki": true,
+    "label_logo": "LOGO DAERAH"
+  },
+  "jenis": {
+    "nota-dinas": {
+      "kategori": "korespondensi internal", "huruf": "Arial", "dasar_huruf": "Pasal 32", "kertas": ["A4"], "dasar_kertas": "Pasal 28",
+      "dasar": "Lampiran I.B.1",
+      "kepala": ["Yth.", "Dari", "Tembusan", "Tanggal", "Nomor", "Sifat", "Lampiran", "Hal"],
+      "garis_setelah_kepala": true, "letak_tanggal": "kepala", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "kepala", "unsur": [], "dasar": "Pasal 26 (mengikuti aturan kearsipan setempat)"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": true, "identitas": ["pangkat", "nip"], "koma": "salah"}
+    },
+    "surat-dinas": {
+      "kategori": "korespondensi eksternal", "huruf": "Arial", "dasar_huruf": "Pasal 32", "kertas": ["A4"], "dasar_kertas": "Pasal 28",
+      "dasar": "Lampiran I.C",
+      "kepala": ["Nomor", "Sifat", "Lampiran", "Hal"],
+      "letak_tanggal": "kanan-atas", "tempat_di_tanggal": true, "kata_di": "wajib",
+      "nomor": {"bentuk": "kepala", "unsur": [], "dasar": "Pasal 26 (mengikuti aturan kearsipan setempat)"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": true, "identitas": ["pangkat", "nip"], "koma": "saran"}
+    },
+    "surat-tugas": {
+      "kategori": "penugasan", "huruf": "Arial", "dasar_huruf": "Pasal 32 tidak menyebut penugasan; Arial dipakai sebagai tafsir", "huruf_tafsir": true,
+      "kertas": ["A4"], "dasar_kertas": "Pasal 28", "dasar": "Pasal 7 dan Lampiran I.A.2",
+      "bentuk": "konsiderans", "konsiderans": ["dasar"], "kata_tugas": "MEMERINTAHKAN:",
+      "letak_tanggal": "kaki", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor}", "unsur": [], "dasar": "Pasal 26 (mengikuti aturan kearsipan setempat)"},
+      "data_petugas": ["nama", "pangkat", "nip", "jabatan"],
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": true, "identitas": ["pangkat", "nip"], "koma": "salah"}
+    },
+    "surat-edaran": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Pasal 32", "kertas": ["A4"], "dasar_kertas": "Pasal 28",
+      "dasar": "Lampiran I.D.2", "yth": "sebelum-judul", "bagian_wajib": [],
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran I.D.2"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": true, "identitas": ["pangkat", "nip"], "koma": "salah"}
+    },
+    "keputusan": {
+      "kategori": "penetapan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 32", "kertas": ["F4", "A4"], "dasar_kertas": "Pasal 27 (mengikuti aturan pembentukan produk hukum daerah)",
+      "dasar": "Pasal 6 (bentuk mengikuti Permendagri 80/2015 jo. 120/2018)",
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Permendagri 80/2015 jo. 120/2018"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "berita-acara": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Pasal 32", "kertas": ["A4"], "dasar_kertas": "Pasal 28",
+      "dasar": "Lampiran I.D.4", "judul_bergaris": true, "pihak_kiri": "kedua",
+      "penutup": "Berita Acara ini dibuat dengan sesungguhnya dalam rangkap {rangkap} untuk dipergunakan sebagaimana mestinya.",
+      "letak_tanggal": "kalimat", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR : {nomor}", "unsur": [], "dasar": "Pasal 26 (mengikuti aturan kearsipan setempat)"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": true, "identitas": ["pangkat", "nip"], "koma": "saran"}
+    }
+  }
+}

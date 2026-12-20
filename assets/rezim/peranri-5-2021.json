@@ -1,0 +1,71 @@
+{
+  "id": "peranri-5-2021",
+  "alias": ["peranri", "anri", "bumd", "bumn", "lembaga", "umum"],
+  "nama": "PerANRI 5/2021",
+  "judul": "Peraturan Arsip Nasional Republik Indonesia Nomor 5 Tahun 2021 tentang Pedoman Umum Tata Naskah Dinas",
+  "berlaku_untuk": "Pedoman umum bagi lembaga negara dan pemda; berlaku mutatis mutandis bagi PTN, BUMN, BUMD, ormas, dan orpol (Pasal 3). Dipakai bila instansi belum punya aturan sendiri",
+  "status": "Berlaku (BN 2021 Nomor 758); mencabut Perka ANRI 2/2014",
+  "sumber": "https://www.peraturan.go.id/files/bn758-2021.pdf",
+  "dicek": "2026-12-21",
+  "margin_cm": {"atas": 2.0, "bawah": 2.5, "kiri": 3.0, "kanan": 2.0, "dasar": "Pasal 78"},
+  "nomor_halaman": {"format": "{n}", "dasar": "Pasal 79 (letak ditetapkan instansi)"},
+  "tembusan": {"tanpa_yth": false, "tanpa_arsip": "saran", "an_wajib_tembusan": false, "titik_dua_jika_satu": true, "dasar": "Pasal 80"},
+  "penanda_tangan": {"dasar": "Lampiran", "tanpa_nip": [], "tanpa_gelar_jika_status": {}},
+  "kop": {
+    "dasar": "Lampiran II huruf B",
+    "huruf": "Arial", "ukuran_awal": 14, "ukuran_akhir": 12, "ukuran_alamat": 10,
+    "tebal_awal": true, "tebal_akhir": true,
+    "lambang_tinggi_cm": 2.15, "lambang_lebar_cm": 2.024, "logo_tinggi_cm": 2.2,
+    "jabatan_huruf": "Bookman Old Style", "jabatan_tebal": true, "alamat_jabatan_di_kaki": false,
+    "label_logo": "LOGO LEMBAGA"
+  },
+  "jenis": {
+    "nota-dinas": {
+      "kategori": "korespondensi internal", "huruf": "Arial", "dasar_huruf": "Pasal 76", "kertas": ["A4"], "dasar_kertas": "Pasal 69",
+      "dasar": "Pasal 24 dan Lampiran I.E", "kop_ringkas": true,
+      "kepala": ["Yth.", "Dari", "Hal", "Tanggal"], "letak_tanggal": "kepala", "tempat_di_tanggal": false,
+      "nomor": {"bentuk": "NOMOR {nomor}", "unsur": ["urut", "klasifikasi", "tahun"], "contoh": "190/KN.01/XI/2020", "dasar": "Pasal 64"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    },
+    "surat-dinas": {
+      "kategori": "korespondensi eksternal", "huruf": "Arial", "dasar_huruf": "Pasal 76", "kertas": ["A4"], "dasar_kertas": "Pasal 69",
+      "dasar": "Lampiran I.H",
+      "kepala": ["Nomor", "Sifat", "Lampiran", "Hal"],
+      "letak_tanggal": "sebaris-nomor", "tempat_di_tanggal": true, "kata_di": "tanpa",
+      "nomor": {"bentuk": "kepala", "unsur": ["keamanan", "urut", "klasifikasi", "tahun"], "contoh": "R/01/KP.01/VI/2013", "dasar": "Pasal 64"},
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    },
+    "surat-tugas": {
+      "kategori": "penugasan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 76", "kertas": ["A4", "F4"], "dasar_kertas": "tidak diatur khusus untuk penugasan",
+      "dasar": "Lampiran I.D",
+      "bentuk": "konsiderans", "konsiderans": ["menimbang", "dasar"], "konsiderans_minimal": 1, "kata_tugas": "Memberi Tugas",
+      "letak_tanggal": "kaki", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor}", "unsur": ["urut", "klasifikasi", "tahun"], "contoh": "KP.00.00/2350/2020", "dasar": "Pasal 63"},
+      "data_petugas": ["nama", "jabatan"],
+      "ttd": {"jabatan": true, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    },
+    "surat-edaran": {
+      "kategori": "pengaturan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 76", "kertas": ["F4"], "dasar_kertas": "Pasal 68",
+      "dasar": "Lampiran I.B", "yth": "sebelum-judul",
+      "bagian_wajib": ["Latar Belakang", "Maksud dan Tujuan", "Ruang Lingkup", "Dasar", "Isi Edaran", "Penutup"],
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran I.B"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": null, "identitas": [], "koma": "salah"}
+    },
+    "keputusan": {
+      "kategori": "penetapan", "huruf": "Bookman Old Style", "dasar_huruf": "Pasal 76", "kertas": ["F4", "A4"], "dasar_kertas": "tidak diatur khusus; Pasal 68 (F4) untuk pengaturan",
+      "dasar": "Lampiran I.C",
+      "letak_tanggal": "ditetapkan", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor} TAHUN {tahun}", "unsur": ["urut", "tahun"], "dasar": "Lampiran I.C"},
+      "ttd": {"jabatan": true, "jabatan_kapital": true, "nama": "kapital", "gelar": false, "identitas": [], "koma": "salah"}
+    },
+    "berita-acara": {
+      "kategori": "khusus", "huruf": "Arial", "dasar_huruf": "Pasal 76", "kertas": ["A4", "F4"], "dasar_kertas": "Pasal 70 (disesuaikan kebutuhan instansi)",
+      "dasar": "Lampiran I.K", "pihak_kiri": "kedua",
+      "penutup": "Berita acara ini dibuat dengan sesungguhnya berdasarkan {dasar}.",
+      "letak_tanggal": "kalimat", "tempat_di_tanggal": true,
+      "nomor": {"bentuk": "NOMOR {nomor}", "unsur": ["urut", "tahun"], "dasar": "Pasal 65"},
+      "ttd": {"jabatan": false, "nama": "biasa", "gelar": null, "identitas": [], "koma": "salah"}
+    }
+  }
+}
